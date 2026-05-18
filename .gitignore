@@ -36,6 +36,10 @@ yarn-error.log*
 # vercel
 .vercel
 
+# tooling caches & local settings
+.token-savior-cache.json
+.claude/
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts
